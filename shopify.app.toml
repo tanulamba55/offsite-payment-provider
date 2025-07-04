@@ -1,25 +1,24 @@
 # Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
 
-name = "<App Name>"
-client_id = "<API Client ID>"
-application_url = "https://example.com"
+client_id = "66dbcd21aadbdce6f24f38f31ad194d8"
+name = "offsite-payment-provider"
+handle = "offsite-payment-provider-1"
+application_url = "https://pierce-andorra-interested-catalog.trycloudflare.com"
 embedded = false
+
+[build]
+automatically_update_urls_on_dev = true
+include_config_on_deploy = true
+
+[webhooks]
+api_version = "2023-07"
 
 [access_scopes]
 # Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
 scopes = "write_payment_gateways,write_payment_sessions"
 
 [auth]
-redirect_urls = [
-  "https://app.example.com/api/auth/callback",
-  "https://app.example.com/api/auth/oauth/callback",
-]
-
-[webhooks]
-api_version = "2023-07"
+redirect_urls = ["https://pierce-andorra-interested-catalog.trycloudflare.com/auth/callback", "https://pierce-andorra-interested-catalog.trycloudflare.com/auth/shopify/callback", "https://pierce-andorra-interested-catalog.trycloudflare.com/api/auth/callback"]
 
 [pos]
 embedded = false
-
-[build]
-include_config_on_deploy = true
